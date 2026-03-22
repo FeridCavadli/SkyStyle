@@ -90,6 +90,8 @@ class FiveDayForecastVM {
             )
         }
 
+        
+
         return result.sorted { $0.weekday < $1.weekday }.prefix(5).map { $0 }
     }
 }
